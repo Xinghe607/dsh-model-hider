@@ -1,4 +1,4 @@
-# dsh-model-hider
+﻿# dsh-model-hider
 
 **暂时隐藏不用的模型组，让模型列表回归清爽。**
 
@@ -34,6 +34,10 @@
 
 ## 安装
 
+### 从插件市场安装（推荐）
+
+在 DeepSeek Harness 的插件市场（左侧栏「插件市场」）搜索 **dsh-model-hider**，点击安装即可，无需手动改配置。
+
 ### 从官方安装入口安装
 
 打开 DeepSeek Harness 的「插件」页 →「添加插件」，输入本插件的名称**dsh-model-hider**或GitHub仓库地址：[https://github.com/Xinghe607/dsh-model-hider](https://github.com/Xinghe607/dsh-model-hider)。然后点击「安装」。从 GitHub 仓库安装需要本机已安装 Git（Windows 可先运行 `winget install Git.Git` 安装）。
@@ -58,13 +62,13 @@
 
 > 注意：本包依赖 `@deepseek-ai/schemastery`（宿主侧 Config schema 用），已在包内 `node_modules` 自带，无需额外安装。
 
+
 ## 关于（About）
 
 - **作者**：Xinghe607。本插件由作者本人与 DeepSeek V4.1 Flash、Xing4.1-Preview 共同编写，完全开源。
 - **协议**：MIT，源码与 Issue 都在本仓库，欢迎提 Issue 和 PR。
 - **灵感**：模型组越攒越多时，模型选择器又长又难找；想临时换个环境试模型，又不想删配置——于是做了这个插件。
 - **范围**：只做“显不显示”，不碰密钥、base URL 和模型定义；派生组（自动识图等）会跟着一起撤掉/恢复。
-
 ## 许可
 
 MIT
