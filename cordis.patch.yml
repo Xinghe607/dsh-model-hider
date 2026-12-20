@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-model-hider
+      name: '@local/dsh-model-hider'
+      config: {}
