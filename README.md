@@ -53,7 +53,7 @@
 你的Agent会自动完成安装。
 
 > 注意：最好使用DeepSeek Harness完成安装。
-### 手动安装（desktop profile）
+### 手动安装（desktop profile）（不推荐）
 
 1. 把本包放在稳定位置，例如 C 盘某个固定文件夹（如 `C:\dsh-plugins\dsh-model-hider`）。
 2. 在 `%DSH_HOME%\profiles\desktop\package.json` 的 `dependencies` 加：
