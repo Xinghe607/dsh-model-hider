@@ -1,0 +1,14 @@
+{
+  "section": "Model groups",
+  "panel": "Model groups",
+  "sectionDesc": "Temporarily hide a whole model group (one block on the Models page). A hidden group disappears from the Models settings page and the composer model list; its configuration, credentials and models stay untouched and can be restored at any time.",
+  "hide": "Hide",
+  "show": "Restore",
+  "hidden": "Hidden",
+  "visible": "Visible",
+  "loading": "Loading model groups…",
+  "empty": "No model groups to manage",
+  "failed": "Operation failed",
+  "busy": "Working…",
+  "noNamespace": "The model-group settings are not ready yet; refresh the page and try again"
+}
