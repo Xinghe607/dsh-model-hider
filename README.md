@@ -1,4 +1,4 @@
-﻿# dsh-model-hider
+# dsh-model-hider
 
 **暂时隐藏不用的模型组，让模型列表回归清爽。**
 
